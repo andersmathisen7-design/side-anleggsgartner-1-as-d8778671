@@ -1,0 +1,25 @@
+{
+  "name": "Anleggsgartner 1 AS",
+  "short_name": "Anleggsgartn",
+  "description": "Anleggsgartner 1 i Trondheim planter og opparbeider hager, parker og andre grøntområder. Fortell oss hva du ser for deg.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#24543a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
